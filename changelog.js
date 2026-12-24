@@ -1,5 +1,11 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+{v:"1.1.543", date:"2026-12-24", items:[
+ {t:"imp", c:{th:"เติมเงิน",en:"Top-up"}, th:["ปรับหน้าเติมเงินให้รองรับการโอนเข้าบัญชีธนาคาร (จะเปิดใช้งานภายหลัง)"], en:["The top-up screen now supports paying by bank transfer (to be switched on later)"]},
+]},
+{v:"1.1.542", date:"2026-12-24", items:[
+ {t:"fix", c:{th:"ผู้เล่นรอบตัว",en:"Nearby players"}, th:["ปรับปรุงการแสดงตำแหน่งผู้เล่นอื่นที่ค้างแล้ววาป และการตีไม่โดน"], en:["Improved other players' positions that froze then warped, and attacks that failed to hit"]},
+]},
 {v:"1.1.539", date:"2026-12-19", items:[
  {t:"fix", c:{th:"กิจกรรม",en:"Events"}, th:["แก้ตายในวอร์แล้วลุกยืนตรงที่ตาย: ตอนโดนสกิลสตันฆ่า หลอดเกิดใหม่สีเหลืองจะนับจนครบ แล้วเกิดที่จุดเกิดโรงเรียนตามปกติ"], en:["Fixed dead players standing up on the spot in wars: after a killing stun the yellow revive gauge now runs out and you revive at your school's spawn point"]},
 ]},
