@@ -1,5 +1,8 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+{v:"1.1.544", date:"2026-12-24", items:[
+ {t:"fix", c:{th:"อัปเดตเกม",en:"Updates"}, th:["แก้ขึ้น 'ตรวจสอบลายเซ็นแพตไม่ผ่าน' ตอนเปิดเกม ผู้ใช้ Android ต้องติดตั้งไฟล์เกมตัวเต็มรุ่นนี้ใหม่หนึ่งครั้ง"], en:["Fixed 'patch signature check failed' when starting the game. Android players need to install this version's full game file once"]},
+]},
 {v:"1.1.543", date:"2026-12-24", items:[
  {t:"imp", c:{th:"เติมเงิน",en:"Top-up"}, th:["ปรับหน้าเติมเงินให้รองรับการโอนเข้าบัญชีธนาคาร (จะเปิดใช้งานภายหลัง)"], en:["The top-up screen now supports paying by bank transfer (to be switched on later)"]},
 ]},
