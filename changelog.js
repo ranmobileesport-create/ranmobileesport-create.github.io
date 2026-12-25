@@ -1,5 +1,11 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
+{v:"1.1.545", date:"2026-12-25", items:[
+ {t:"new", c:{th:"ไอเทม",en:"Items"}, th:["เพิ่มรถกระบะ D-Max ซิ่ง เครื่องเทอร์โบ นั่งได้ 2 คน (ใช้ได้ 7 วัน) ในร้านไอเทม"], en:["New D-Max turbo pickup for 2 riders (7 days) in the item shop"]},
+ {t:"imp", c:{th:"สกิล",en:"Skills"}, th:["สกิล Wing Piece ของ Shaman ติดคริติคอล 50%","สกิลธนู 2 สกิลมีโอกาสทำให้เป้าหมายกระเด็น 50%"], en:["Shaman's Wing Piece now lands a critical hit 50% of the time","Two Archer skills now have a 50% chance to knock the target back"]},
+ {t:"imp", c:{th:"เติมเงิน",en:"Top-up"}, th:["ถ้าระบบเติมเงินปิดอยู่ หน้าเติมเงินจะแจ้งว่า \"ปิดเติมเงินชั่วคราว\""], en:["When top-up is switched off, the top-up screen now says so"]},
+ {t:"fix", c:{th:"อัปเดตเกม",en:"Updates"}, th:["Android ที่ลงรุ่น 1.1.544 ไว้ ให้ติดตั้งไฟล์เกมรุ่นนี้ทับหนึ่งครั้ง"], en:["Android players on 1.1.544 need to install this version's game file over it once"]},
+]},
 {v:"1.1.544", date:"2026-12-24", items:[
  {t:"fix", c:{th:"อัปเดตเกม",en:"Updates"}, th:["แก้ขึ้น 'ตรวจสอบลายเซ็นแพตไม่ผ่าน' ตอนเปิดเกม ผู้ใช้ Android ต้องติดตั้งไฟล์เกมตัวเต็มรุ่นนี้ใหม่หนึ่งครั้ง"], en:["Fixed 'patch signature check failed' when starting the game. Android players need to install this version's full game file once"]},
 ]},
