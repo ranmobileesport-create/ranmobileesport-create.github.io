@@ -35,7 +35,16 @@
     document.querySelectorAll("[data-i18n-ph]").forEach(function (el) { el.placeholder = t(el.getAttribute("data-i18n-ph")); });
     document.querySelectorAll(".v-latest").forEach(function (el) { el.textContent = S.latest; });
     document.querySelectorAll(".v-date").forEach(function (el) { el.textContent = fmtDate(S.date); });
-    document.querySelectorAll(".apk-link").forEach(function (el) { if (S.apk) { el.href = S.apk; el.setAttribute("rel", "nofollow"); } else { el.href = "#"; el.setAttribute("data-soon", "android"); } });
+    document.querySelectorAll(".apk-link").forEach(function (el) {
+      if (S.apk) {
+        el.href = S.apk; el.setAttribute("rel", "nofollow");
+        if (S.apkVer && !el.querySelector(".apk-ver")) { var v = document.createElement("small"); v.className = "apk-ver"; v.textContent = " · V" + S.apkVer; el.appendChild(v); }
+      } else { el.href = "#"; el.setAttribute("data-soon", "android"); }
+    });
+    // The changelog's version can run ahead of the downloadable APK: say which file the button gives.
+    document.querySelectorAll(".apk-now").forEach(function (el) {
+      if (S.apk && S.apkVer && S.apkVer !== S.latest) { el.textContent = t("get.apknow", { a: S.apkVer }); el.hidden = false; } else { el.hidden = true; }
+    });
     document.addEventListener("click", function (e) { var a = e.target.closest("[data-soon]"); if (!a) return; e.preventDefault(); alert("เปิดให้ดาวน์โหลดเร็ว ๆ นี้ / Coming soon"); });
     var cur = L.find(function (l) { return l[0] === lang; });
     document.getElementById("langcode").textContent = cur ? cur[2] : "TH";
