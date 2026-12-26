@@ -1,6 +1,14 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
-{v:"1.1.545", date:"2026-12-25", items:[
+{v:"1.1.549", date:"2026-12-27", items:[
+ {t:"new", c:{th:"ไอเทม",en:"Items"}, th:["เพิ่มกล่อง POWER UP 50 และ 100 กับกล่องบัฟแบบ x10 และชิ้นบัฟใช้ครั้งเดียว","กล่องของขวัญ 4 แบบให้ของกล่องละ 10 ชิ้น"], en:["New POWER UP 50 and 100 boxes, x10 buff boxes and one-use buff pieces","The four gift boxes now hold 10 each"]},
+ {t:"new", c:{th:"เสียง",en:"Voice"}, th:["ไมค์: แตะหนึ่งครั้งเพื่อเปิด/ปิด (ขอบสีเขียวตอนเปิด) กดค้างเพื่อพูดได้เหมือนเดิม","เลือกช่องคุย กิลด์ / ปาร์ตี้ / ใกล้เคียง ใต้ปุ่มไมค์ ไมค์ปิดเองเมื่อสลับออกจากเกม"], en:["Mic: tap to open or close (green rim while open), hold to talk as before","Pick guild / party / nearby under the mic; the mic closes when you leave the app"]},
+ {t:"imp", c:{th:"ออโต้",en:"Auto"}, th:["BOT AUTO ทดลองใช้ฟรีได้ครั้งเดียวต่อตัวละคร","ตั้งค่า \"ตามหัวปาร์ตี้\" เดินตามหัวปาร์ตี้จริงเมื่ออยู่ห่างเกิน 3 เมตร"], en:["BOT AUTO free trial is once per character","\"Follow party leader\" now walks to the leader when more than 3 m away"]},
+ {t:"imp", c:{th:"กาชา",en:"Gacha"}, th:["ตู้กาชาเปลี่ยนเป็น 50 P (กาชาเงินยังเป็น 499)","แถบการันตีโชว์โอกาสได้ของหายากของรอบถัดไป"], en:["Gacha machines now cost 50 P (money gacha stays 499)","The guarantee bar shows the next pull's rare chance"]},
+ {t:"imp", c:{th:"สกิล",en:"Skills"}, th:["สกิล 7 สกิลมี Crushing Blow 30% ทุกเลเวล และหน้าต่างสกิลแสดงค่านี้แล้ว","ปรับของดรอปบอส Experiment Human (42_10)"], en:["Seven skills now have Crushing Blow 30% at every level, shown in the skill window","Boss Experiment Human (42_10) drop list changed"]},
+ {t:"fix", c:{th:"การต่อสู้",en:"Combat"}, th:["ตอนคนเยอะ (เช่น Tyranny) ผู้เล่นที่ตายจะล้มให้เห็นทันที ไม่ยืนค้างจนเกิดใหม่ และตีไม่ขึ้น MISS","ป้ายชื่อมอนสเตอร์ตัวสูงอยู่เหนือหัวพอดี"], en:["In crowds (e.g. Tyranny) killed players fall at once instead of standing until respawn and showing MISS","Tall monsters' name plates sit just above the head"]},
+ {t:"fix", c:{th:"อัปเดตเกม",en:"Updates"}, th:["Android ที่ลงรุ่น 1.1.545 ไว้ ให้ติดตั้งไฟล์เกมรุ่นนี้ทับหนึ่งครั้ง (ไม่ต้องลบเกมเดิม)"], en:["Android players on 1.1.545 need to install this version's game file over it once (no need to uninstall)"]},
+]},{v:"1.1.545", date:"2026-12-25", items:[
  {t:"new", c:{th:"ไอเทม",en:"Items"}, th:["เพิ่มรถกระบะ D-Max ซิ่ง เครื่องเทอร์โบ นั่งได้ 2 คน (ใช้ได้ 7 วัน) ในร้านไอเทม"], en:["New D-Max turbo pickup for 2 riders (7 days) in the item shop"]},
  {t:"imp", c:{th:"สกิล",en:"Skills"}, th:["สกิล Wing Piece ของ Shaman ติดคริติคอล 50%","สกิลธนู 2 สกิลมีโอกาสทำให้เป้าหมายกระเด็น 50%"], en:["Shaman's Wing Piece now lands a critical hit 50% of the time","Two Archer skills now have a 50% chance to knock the target back"]},
  {t:"imp", c:{th:"เติมเงิน",en:"Top-up"}, th:["ถ้าระบบเติมเงินปิดอยู่ หน้าเติมเงินจะแจ้งว่า \"ปิดเติมเงินชั่วคราว\""], en:["When top-up is switched off, the top-up screen now says so"]},
