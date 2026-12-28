@@ -1,6 +1,14 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
-{v:"1.1.549", date:"2026-12-27", items:[
+{v:"1.1.550", date:"2026-12-28", items:[
+ {t:"new", c:{th:"ไอเทม",en:"Items"}, th:["กล่องบัฟมรกตใช้ได้นานขึ้น (3 ชม. เป็น 6 ชม. และ 6 ชม. เป็น 12 ชม.) และมีกล่องบัฟ 1 วันแบบใหม่ในร้านไอเทม ราคา 49 P","D-Max ซิ่ง แสดงชื่อ (7วัน) ให้รู้ว่าใช้ได้ 7 วัน"], en:["Emerald buff boxes last longer (3 h to 6 h, 6 h to 12 h), plus new 1-day buff boxes in the item shop for 49 P","D-Max now shows (7 days) in its name"]},
+ {t:"new", c:{th:"สร้อย",en:"Necklaces"}, th:["สร้อยแม่ค้าทั้ง 5 แบบมีชื่อใหม่และป้ายลอยเหนือตัวละครที่มองเห็นได้แล้ว","สร้อยสตรีมเมอร์มีไอคอนใหม่"], en:["The five merchant necklaces have new names and a badge you can now see above the character","Streamer necklaces have a new icon"]},
+ {t:"imp", c:{th:"กาชา",en:"Gacha"}, th:["รอบที่ 1-29 ของตู้กาชาที่มีการันตี มีโอกาสได้ของหายาก 0.01% (เดิม 0%)"], en:["Pulls 1-29 of guaranteed gacha machines now have a 0.01% rare chance (was 0%)"]},
+ {t:"imp", c:{th:"ออโต้",en:"Auto"}, th:["ช่องบัตรบัฟใน AUTO ใส่บัตรบัฟแบบใช้ครั้งเดียวได้แล้ว จะกดใช้ใบใหม่เมื่อบัฟเดิมหมดเท่านั้น"], en:["AUTO buff-card slots now take one-use buff cards; a new card is used only when the buff has run out"]},
+ {t:"imp", c:{th:"สกิล",en:"Skills"}, th:["ปรับราคาเรียนสกิลเลเวล 67 ขึ้นไป สกิลวิ่ง และสกิลเลเวล 160 / 175 / 191"], en:["New learning prices for skills from level 67 up, run skills and level 160 / 175 / 191 skills"]},
+ {t:"fix", c:{th:"แก้ไข",en:"Fixes"}, th:["พื้นหน้าห้องคอมพิวเตอร์ไม่เป็นสีดำแล้ว","ปิดป๊อกเด้งชั่วคราว"], en:["The floor in front of the computer room no longer turns black","Pok Deng is closed for now"]},
+ {t:"fix", c:{th:"อัปเดตเกม",en:"Updates"}, th:["Android ที่ลงรุ่น 1.1.541-1.1.549 ไว้ ให้ติดตั้งไฟล์เกมรุ่นนี้ทับหนึ่งครั้ง (ไม่ต้องลบเกมเดิม) ส่วนรุ่น 1.1.540 หรือเก่ากว่าต้องลบเกมเดิมก่อน"], en:["Android players on 1.1.541-1.1.549 install this version's game file over it once (no need to uninstall); 1.1.540 or older must uninstall first"]},
+]},{v:"1.1.549", date:"2026-12-27", items:[
  {t:"new", c:{th:"ไอเทม",en:"Items"}, th:["เพิ่มกล่อง POWER UP 50 และ 100 กับกล่องบัฟแบบ x10 และชิ้นบัฟใช้ครั้งเดียว","กล่องของขวัญ 4 แบบให้ของกล่องละ 10 ชิ้น"], en:["New POWER UP 50 and 100 boxes, x10 buff boxes and one-use buff pieces","The four gift boxes now hold 10 each"]},
  {t:"new", c:{th:"เสียง",en:"Voice"}, th:["ไมค์: แตะหนึ่งครั้งเพื่อเปิด/ปิด (ขอบสีเขียวตอนเปิด) กดค้างเพื่อพูดได้เหมือนเดิม","เลือกช่องคุย กิลด์ / ปาร์ตี้ / ใกล้เคียง ใต้ปุ่มไมค์ ไมค์ปิดเองเมื่อสลับออกจากเกม"], en:["Mic: tap to open or close (green rim while open), hold to talk as before","Pick guild / party / nearby under the mic; the mic closes when you leave the app"]},
  {t:"imp", c:{th:"ออโต้",en:"Auto"}, th:["BOT AUTO ทดลองใช้ฟรีได้ครั้งเดียวต่อตัวละคร","ตั้งค่า \"ตามหัวปาร์ตี้\" เดินตามหัวปาร์ตี้จริงเมื่ออยู่ห่างเกิน 3 เมตร"], en:["BOT AUTO free trial is once per character","\"Follow party leader\" now walks to the leader when more than 3 m away"]},
