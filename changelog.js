@@ -1,6 +1,10 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
-{v:"1.1.550", date:"2026-12-28", items:[
+{v:"1.1.551", date:"2026-12-28", items:[
+ {t:"fix", c:{th:"สร้อย",en:"Necklaces"}, th:["ป้ายร้านค้าเหนือหัวของสร้อยแม่ค้า มองเห็นบนมือถือแล้ว (เดิมลอยสูงเกินจอ)","สร้อยสตรีมเมอร์มีป้าย STREAMER ลอยเหนือหัวเหมือนป้ายร้านค้า"], en:["Merchant necklace shop signs now show above the head on phones (they floated out of view before)","Streamer necklaces now show a STREAMER sign above the head, like the shop signs"]},
+ {t:"imp", c:{th:"ออโต้",en:"Auto"}, th:["เอาแถวบัตรบัฟออกจากหน้าต่างยาอัตโนมัติ ตั้งค่า HP / MP / SP ได้เหมือนเดิม"], en:["The buff-card row is removed from the auto-potion window; HP / MP / SP settings are unchanged"]},
+ {t:"fix", c:{th:"อัปเดตเกม",en:"Updates"}, th:["Android ที่ลงรุ่น 1.1.541-1.1.550 ไว้ ให้ติดตั้งไฟล์เกมรุ่นนี้ทับหนึ่งครั้ง (ไม่ต้องลบเกมเดิม) ส่วนรุ่น 1.1.540 หรือเก่ากว่าต้องลบเกมเดิมก่อน"], en:["Android players on 1.1.541-1.1.550 install this version's game file over it once (no need to uninstall); 1.1.540 or older must uninstall first"]},
+]},{v:"1.1.550", date:"2026-12-28", items:[
  {t:"new", c:{th:"ไอเทม",en:"Items"}, th:["กล่องบัฟมรกตใช้ได้นานขึ้น (3 ชม. เป็น 6 ชม. และ 6 ชม. เป็น 12 ชม.) และมีกล่องบัฟ 1 วันแบบใหม่ในร้านไอเทม ราคา 49 P","D-Max ซิ่ง แสดงชื่อ (7วัน) ให้รู้ว่าใช้ได้ 7 วัน"], en:["Emerald buff boxes last longer (3 h to 6 h, 6 h to 12 h), plus new 1-day buff boxes in the item shop for 49 P","D-Max now shows (7 days) in its name"]},
  {t:"new", c:{th:"สร้อย",en:"Necklaces"}, th:["สร้อยแม่ค้าทั้ง 5 แบบมีชื่อใหม่และป้ายลอยเหนือตัวละครที่มองเห็นได้แล้ว","สร้อยสตรีมเมอร์มีไอคอนใหม่"], en:["The five merchant necklaces have new names and a badge you can now see above the character","Streamer necklaces have a new icon"]},
  {t:"imp", c:{th:"กาชา",en:"Gacha"}, th:["รอบที่ 1-29 ของตู้กาชาที่มีการันตี มีโอกาสได้ของหายาก 0.01% (เดิม 0%)"], en:["Pulls 1-29 of guaranteed gacha machines now have a 0.01% rare chance (was 0%)"]},
