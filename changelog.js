@@ -1,6 +1,10 @@
 // Release notes, newest first. t: new | imp | fix. Text in Thai (th) and English (en); other languages show English.
 window.CHANGELOG = [
-{v:"1.1.551", date:"2026-12-28", items:[
+{v:"1.1.552", date:"2026-12-29", items:[
+ {t:"fix", c:{th:"สัตว์เลี้ยง",en:"Pets"}, th:["สัตว์เลี้ยงออกมาเองอีกครั้งหลังตัวละครตาย ฟื้น หรือย้ายแผนที่ (ถ้าเก็บสัตว์เลี้ยงเองจะไม่ออกมาเอง)"], en:["Your pet comes back by itself after you die, revive or change map (a pet you put away yourself stays away)"]},
+ {t:"imp", c:{th:"ไอเทม",en:"Items"}, th:["กล่องและบัตรผ่าน Tokyo บอกในคำอธิบายแล้วว่าเข้าได้ตั้งแต่เลเวล 150 ขึ้นไป"], en:["Tokyo pass boxes and cards now say in their description that entry is from level 150"]},
+ {t:"fix", c:{th:"อัปเดตเกม",en:"Updates"}, th:["Android ที่ลงรุ่น 1.1.541-1.1.551 ไว้ ให้ติดตั้งไฟล์เกมรุ่นนี้ทับหนึ่งครั้ง (ไม่ต้องลบเกมเดิม) ส่วนรุ่น 1.1.540 หรือเก่ากว่าต้องลบเกมเดิมก่อน"], en:["Android players on 1.1.541-1.1.551 install this version's game file over it once (no need to uninstall); 1.1.540 or older must uninstall first"]},
+]},{v:"1.1.551", date:"2026-12-28", items:[
  {t:"fix", c:{th:"สร้อย",en:"Necklaces"}, th:["ป้ายร้านค้าเหนือหัวของสร้อยแม่ค้า มองเห็นบนมือถือแล้ว (เดิมลอยสูงเกินจอ)","สร้อยสตรีมเมอร์มีป้าย STREAMER ลอยเหนือหัวเหมือนป้ายร้านค้า"], en:["Merchant necklace shop signs now show above the head on phones (they floated out of view before)","Streamer necklaces now show a STREAMER sign above the head, like the shop signs"]},
  {t:"imp", c:{th:"ออโต้",en:"Auto"}, th:["เอาแถวบัตรบัฟออกจากหน้าต่างยาอัตโนมัติ ตั้งค่า HP / MP / SP ได้เหมือนเดิม"], en:["The buff-card row is removed from the auto-potion window; HP / MP / SP settings are unchanged"]},
  {t:"fix", c:{th:"อัปเดตเกม",en:"Updates"}, th:["Android ที่ลงรุ่น 1.1.541-1.1.550 ไว้ ให้ติดตั้งไฟล์เกมรุ่นนี้ทับหนึ่งครั้ง (ไม่ต้องลบเกมเดิม) ส่วนรุ่น 1.1.540 หรือเก่ากว่าต้องลบเกมเดิมก่อน"], en:["Android players on 1.1.541-1.1.550 install this version's game file over it once (no need to uninstall); 1.1.540 or older must uninstall first"]},
