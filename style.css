@@ -330,3 +330,11 @@ html:not([lang=en]):not([lang=vi]):not([lang=id]):not([lang=ms]) :is(.kicker,.bt
 .howto.ios li:before{color:#fff;background:linear-gradient(#4a4d53,#14161a)}
 @media (min-width:1021px){.install-grid{grid-template-columns:1fr 1fr}.install-grid .req{grid-column:1/-1}.install-grid .req dl{grid-template-columns:1fr 1fr;column-gap:32px}}
 .apk-link .apk-ver{display:inline;color:inherit;font-family:inherit;font-size:.9em;letter-spacing:normal;text-transform:none;opacity:.85;margin-left:2px}
+
+/* 2026-12-29 Windows PC */
+@media (min-width:1021px){.get-grid{grid-template-columns:repeat(4,1fr)}}
+@media (min-width:761px) and (max-width:1020px){.get-grid{grid-template-columns:repeat(3,1fr)}}
+.win-files{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.win-files .btn{flex:1 1 220px;justify-content:center}
+.btn svg{flex:none}
+@media (max-width:640px){.stores .store{flex:1 1 100%}}

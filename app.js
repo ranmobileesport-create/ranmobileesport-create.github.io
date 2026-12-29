@@ -41,6 +41,16 @@
         if (S.apkVer && !el.querySelector(".apk-ver")) { var v = document.createElement("small"); v.className = "apk-ver"; v.textContent = " · V" + S.apkVer; el.appendChild(v); }
       } else { el.href = "#"; el.setAttribute("data-soon", "android"); }
     });
+    // 2026-12-29: Windows PC download, two zip parts (see SITE.win).
+    var W = S.win;
+    document.querySelectorAll(".win-part").forEach(function (el) {
+      var f = W && W.files && W.files[+el.getAttribute("data-part")];
+      if (!f) { el.href = "#"; el.setAttribute("data-soon", "pc"); return; }
+      el.href = f.url; el.setAttribute("rel", "nofollow");
+      var lab = el.querySelector(".win-size");
+      if (lab) lab.textContent = " · " + (f.mb / 1024).toFixed(2) + " GB";
+    });
+    document.querySelectorAll(".win-ver").forEach(function (el) { el.textContent = W ? W.ver : ""; });
     // The changelog's version can run ahead of the downloadable APK: say which file the button gives.
     document.querySelectorAll(".apk-now").forEach(function (el) {
       if (S.apk && S.apkVer && S.apkVer !== S.latest) { el.textContent = t("get.apknow", { a: S.apkVer }); el.hidden = false; } else { el.hidden = true; }
