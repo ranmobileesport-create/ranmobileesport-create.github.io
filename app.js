@@ -110,7 +110,7 @@
     var rows = rel.items.filter(function (x) {
       if (filter !== "all" && x.t !== filter) return false;
       if (!q) return true;
-      var a = itemText(x); return (a.h + " " + a.p + " " + a.c + " " + x.en[0] + " " + x.th[0]).toLowerCase().indexOf(q) >= 0;
+      var a = itemText(x); return (a.h + " " + (a.p || "") + " " + a.c + " " + x.en[0] + " " + x.th[0]).toLowerCase().indexOf(q) >= 0;
     });
     if (!rows.length) { document.getElementById("entries").innerHTML = '<p class="empty">' + esc(t("log.empty")) + "</p>"; return; }
     var groups = {}, order = [];
@@ -119,7 +119,7 @@
     document.getElementById("entries").innerHTML = order.map(function (g) {
       return '<div class="group"><h4><span>' + esc(g) + "</span><span>" + groups[g].length + "</span></h4>" + groups[g].map(function (x) {
         var a = itemText(x);
-        return '<div class="entry"><span class="t ' + x.t + '">' + esc(label[x.t]) + "</span><div><b>" + esc(a.h) + "</b><span>" + esc(a.p) + "</span></div></div>";
+        return '<div class="entry"><span class="t ' + x.t + '">' + esc(label[x.t]) + "</span><div><b>" + esc(a.h) + "</b>" + (a.p ? "<span>" + esc(a.p) + "</span>" : "") + "</div></div>";
       }).join("") + "</div>";
     }).join("");
   }
