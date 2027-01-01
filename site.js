@@ -7,10 +7,10 @@ window.SITE = {
   apkVer: "1.1.555",
   // 2026-12-29 (owner): Windows PC client, two zips on a GitHub Release (one file would be over GitHub's 2 GB limit).
   win: {
-    ver: "1.1.554",
+    ver: "1.1.555",
     files: [
-      { name: "RanMobile-Windows-1.1.554-part1.zip", mb: 1035, url: "https://github.com/ranmobileesport-create/ranmobileesport-create.github.io/releases/download/win-1.1.554/RanMobile-Windows-1.1.554-part1.zip" },
-      { name: "RanMobile-Windows-1.1.554-part2.zip", mb: 1425, url: "https://github.com/ranmobileesport-create/ranmobileesport-create.github.io/releases/download/win-1.1.554/RanMobile-Windows-1.1.554-part2.zip" }
+      { name: "RanMobile-Windows-1.1.555-part1.zip", mb: 1035, url: "https://github.com/ranmobileesport-create/ranmobileesport-create.github.io/releases/download/win-1.1.555/RanMobile-Windows-1.1.555-part1.zip" },
+      { name: "RanMobile-Windows-1.1.555-part2.zip", mb: 1425, url: "https://github.com/ranmobileesport-create/ranmobileesport-create.github.io/releases/download/win-1.1.555/RanMobile-Windows-1.1.555-part2.zip" }
     ]
   }
 };
